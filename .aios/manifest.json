@@ -1,17 +1,20 @@
 {
-  "project": "portaled-",
-  "tagline": "AI OS runtime",
-  "ai_os": true,
-  "layers": {
-    "ui": ["TypeScript", "HTML", "CSS"],
-    "orchestration": ["Python", "Agent loops", "Memory", "Model routing"],
-    "system_engine": ["C++", "Rust", "Vector DB", "LLM runtime"],
-    "kernel_core": ["C", "Assembly", "HAL", "MMU"]
+  "service": "PoRTaLed-",
+  "repo": "FacePrintPay/PoRTaLed-",
+  "license": "MIT",
+  "visibility": "public",
+  "fork_dependent": true,
+  "upstream_repo": "Kre8tive-Space/PoRTaLed-",
+  "original_developer": "Kre8tive-Space",
+  "vertical_layer": "LAYER_3_PORTALS_CANVAS",
+  "schema_role": "End-user web portal, interactive canvas & sponsorship UI.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=PoRTaLed-&repo=FacePrintPay/PoRTaLed-",
+  "system_graph_webview": "https://github.io?node=PoRTaLed-&repo=FacePrintPay/PoRTaLed-",
+  "stack": {
+    "HTML": 4,
+    "SQL": 1,
+    "Shell": 1
   },
-  "agents": [
-    "Security controls",
-    "Memory orchestration",
-    "Tool routing",
-    "Governed execution"
-  ]
+  "updated_at": "2026-12-16T12:58:17Z"
 }

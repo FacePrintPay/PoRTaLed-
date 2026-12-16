@@ -1,0 +1,11 @@
+{
+  "node": "PoRTaLed-",
+  "repo": "FacePrintPay/PoRTaLed-",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/PoRTaLed-_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 17,
+  "ts": "2026-12-16T12:58:17Z"
+}
