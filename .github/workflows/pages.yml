@@ -37,12 +37,12 @@ jobs:
           fi
           if [ ! -f site/index.html ]; then
             cat > site/index.html <<'EOF2'
-<!doctype html>
-<html lang="en">
-  <head><meta charset="utf-8"><title>Repository</title></head>
-  <body><h1>Repository</h1><p>GitHub Pages enabled.</p></body>
-</html>
-EOF2
+            <!doctype html>
+            <html lang="en">
+              <head><meta charset="utf-8"><title>Repository</title></head>
+              <body><h1>Repository</h1><p>GitHub Pages enabled.</p></body>
+            </html>
+            EOF2
           fi
 
       - name: Upload artifact
