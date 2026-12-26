@@ -1,17 +1,15 @@
 # PoRTaLed-
 
-**Sovereign AIOS Node** • `FacePrintPay/PoRTaLed-` • License: `MIT`
+PoRTaLed- — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 1 verified DB capabilities and 31 tracked modules with RPA + NLP build automation.
 
-- **Forked Dependent Of:** `Kre8tive-Space/PoRTaLed-` (Original Developer: `@Kre8tive-Space`)
-## Sovereign AIOS Vertical Integration
-- **Layer:** `LAYER_3_PORTALS_CANVAS` — End-user web portal, interactive canvas & sponsorship UI.
-- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=PoRTaLed-&repo=FacePrintPay/PoRTaLed-)
-- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=PoRTaLed-&repo=FacePrintPay/PoRTaLed-)
-- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
-- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/PoRTaLed-_aios.ipynb` | `Dockerfile` | `vercel.json`
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-## Verified Codebase Stack (17 Files)
-`{"HTML": 4, "SQL": 1, "Shell": 1}`
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Verified Capabilities (`master_index.db`)
+| Domain | Method | Endpoint | Source |
+|---|---|---|---|
+| `infra_devops` | `GET` | `/api/health` | `app.py` |
